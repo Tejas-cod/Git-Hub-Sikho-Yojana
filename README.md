@@ -1,2 +1,3 @@
 # Git-Hub-Sikho-Yojana
-Fok Diggers
+Learning Git Hub is not daijobu
+House md Thukuna
